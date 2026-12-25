@@ -20,6 +20,9 @@ venv/
 runs/
 outputs/
 
+# ---- TeX sources are not published from this repository ----
+*.tex
+
 # ---- Local scratch files and one-off scripts (never commit) ----
 _tmp*
 _tmp/
