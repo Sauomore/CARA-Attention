@@ -19,3 +19,25 @@ venv/
 *.safetensors
 runs/
 outputs/
+
+# ---- Local scratch files and one-off scripts (never commit) ----
+_tmp*
+_tmp/
+_scratch_*
+scratch/
+_check_*.py
+_verify_*.py
+_probe_*.py
+_audit_*.py
+_debug_*.py
+_dbg*.py
+*.tmp
+*.bak
+*.orig
+*.log
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
