@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Checkpoints / large artifacts (never commit trained weights)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+runs/
+outputs/
